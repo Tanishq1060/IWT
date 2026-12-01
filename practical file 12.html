@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+
+  <style>
+    /* INHERITANCE: children copy font and colour from their parent.
+       We set them once on body, and all text inside gets them. */
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      background-color: #eef2f7;
+    }
+
+    /* ELEMENT selector: all h1 elements */
+    h1 {
+      text-align: center;
+    }
+
+    /* CLASS selector: any element with class="card" */
+    .card {
+      background-color: white;
+      width: 350px;
+      margin: 20px auto;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+
+    /* ID selector: only the element with id="student-name" */
+    #student-name {
+      color: darkblue;
+    }
+
+    /* ATTRIBUTE selector: links that open in a new tab */
+    a[target="_blank"] {
+      color: green;
+    }
+
+    /* COMBINED (descendant) selector: li inside .skills only */
+    .skills li {
+      color: purple;
+    }
+
+    /* COMBINED (element + class) selector */
+    p.status {
+      font-weight: bold;
+    }
+
+    /* SPECIFICITY demo: all three rules target the same paragraph.
+       Order of strength: inline > ID > class > element */
+    p {
+      color: gray;           /* weakest: element */
+    }
+    .special {
+      color: orange;         /* stronger: class */
+    }
+    #winner {
+      color: red;            /* strongest here: ID */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Student Profile</h1>
+
+  <div class="card">
+    <h2 id="student-name">Tanishq Jaswal</h2>
+    <p class="status">Status: Active student</p>
+    <p>Course: CSE, 1st Year</p>
+
+    <h3>Skills</h3>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>C Programming</li>
+    </ul>
+
+    <p>
+      Portfolio:
+      <a href="https://example.com" target="_blank">Open in new tab</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Specificity Demo</h2>
+    <p>Only element rule: gray</p>
+    <p class="special">Element + class rule: orange</p>
+    <p class="special" id="winner">Element + class + ID rule: red (ID wins)</p>
+    <p class="special" id="winner" style="color: blue;">
+      Inline style: blue (inline beats everything)
+    </p>
+  </div>
+
+</body>
+</html>

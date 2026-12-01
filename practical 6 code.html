@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="#" method="post">
+    <p>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name">
+    </p>
+    <p>
+      <label for="pass">Password:</label>
+      <input type="password" id="pass" name="password">
+    </p>
+    <p>
+      Gender:
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+    </p>
+    <p>
+      Hobbies:
+      <input type="checkbox" id="read" name="hobby" value="reading">
+      <label for="read">Reading</label>
+      <input type="checkbox" id="sport" name="hobby" value="sports">
+      <label for="sport">Sports</label>
+      <input type="checkbox" id="music" name="hobby" value="music">
+      <label for="music">Music</label>
+    </p>
+    <p>
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="">-- Select --</option>
+        <option value="bca">BCA</option>
+        <option value="be-CSE">Be-cse</option>
+      </select>
+    </p>
+    <p>
+      <label for="address">Address:</label><br>
+      <textarea id="address" name="address" rows="4" cols="40"></textarea>
+    </p>
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>

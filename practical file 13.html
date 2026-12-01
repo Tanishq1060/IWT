@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Cards</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    /* BOX-SIZING: border-box means width includes padding and border.
+       Without it, a 250px wide box with 20px padding becomes 290px wide. */
+    * {
+      box-sizing: border-box;
+    }
+
+    .card {
+      background-color: white;         /* background */
+      width: 250px;                    /* width */
+      height: 300px;                   /* height */
+      padding: 20px;                   /* space INSIDE the border */
+      margin: 15px;                    /* space OUTSIDE the border */
+      border: 2px solid #4a90d9;       /* border */
+      border-radius: 10px;             /* rounded corners */
+      display: inline-block;           /* cards sit side by side */
+      vertical-align: top;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #1a3c6e;
+    }
+
+    .price {
+      font-size: 22px;
+      color: green;
+      font-weight: bold;
+    }
+
+    .card button {
+      background-color: #4a90d9;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+    /* A second style: shows how a class can change the look */
+    .card.sale {
+      background-color: #fff5e6;
+      border-color: orange;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Our Services</h1>
+
+  <div style="text-align: center;">
+
+    <div class="card">
+      <h2>Web Design</h2>
+      <p>We design simple and clean websites for small businesses.</p>
+      <p class="price">Rs. 5,000</p>
+      <button>Order Now</button>
+    </div>
+
+    <div class="card sale">
+      <h2>App Development</h2>
+      <p>Mobile apps for Android and iPhone. Special offer this month.</p>
+      <p class="price">Rs. 15,000</p>
+      <button>Order Now</button>
+    </div>
+
+    <div class="card">
+      <h2>SEO Service</h2>
+      <p>Help your website show up higher in search results.</p>
+      <p class="price">Rs. 3,000</p>
+      <button>Order Now</button>
+    </div>
+
+  </div>
+
+</body>
+</html>

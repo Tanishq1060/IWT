@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Needed for responsive design on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff8f0;
+    }
+
+    /* HEADER as a flex container:
+       justify-content = alignment along the row
+       align-items = alignment up and down */
+    header {
+      background-color: #c0392b;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;   /* name left, menu right */
+      align-items: center;
+    }
+
+    header h1 { margin: 0; }
+
+    nav {
+      display: flex;
+      gap: 15px;                        /* spacing between links */
+    }
+
+    nav a { color: white; text-decoration: none; }
+
+    /* MAIN FLEX CONTAINER for the food cards */
+    .menu {
+      display: flex;
+      flex-direction: row;              /* direction: row or column */
+      flex-wrap: wrap;                  /* wrapping: move to next line if no space */
+      justify-content: center;          /* alignment */
+      gap: 20px;                        /* spacing */
+      padding: 20px;
+    }
+
+    /* FLEX ITEMS (sizing):
+       flex: 1 1 250px means grow, shrink, and start at 250px wide */
+    .item {
+      flex: 1 1 250px;
+      max-width: 320px;
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;           /* stack content top to bottom */
+      justify-content: space-between;
+    }
+
+    .item h2 { margin-top: 0; color: #c0392b; }
+
+    /* Price and button side by side in a row */
+    .item .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price { font-weight: bold; color: green; }
+
+    .item button {
+      background-color: #c0392b;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 4px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #333;
+      color: white;
+    }
+
+    /* RESPONSIVE: on small screens, stack the header content */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .item {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tasty Bites</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main class="menu">
+
+    <div class="item">
+      <h2>Veg Burger</h2>
+      <p>Crispy patty with fresh lettuce and tomato.</p>
+      <div class="bottom">
+        <span class="price">Rs. 99</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <h2>Paneer Pizza</h2>
+      <p>Cheesy pizza topped with paneer and capsicum.</p>
+      <div class="bottom">
+        <span class="price">Rs. 249</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <h2>Pasta</h2>
+      <p>Creamy white sauce pasta with vegetables.</p>
+      <div class="bottom">
+        <span class="price">Rs. 149</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <h2>French Fries</h2>
+      <p>Golden fries served with ketchup.</p>
+      <div class="bottom">
+        <span class="price">Rs. 79</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <h2>Cold Coffee</h2>
+      <p>Chilled coffee with ice cream on top.</p>
+      <div class="bottom">
+        <span class="price">Rs. 119</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <h2>Brownie</h2>
+      <p>Warm chocolate brownie with a chocolate drizzle.</p>
+      <div class="bottom">
+        <span class="price">Rs. 89</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tasty Bites</p>
+  </footer>
+
+</body>
+</html>

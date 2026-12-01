@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+
+  <style>
+    body { font-family: Arial, sans-serif; font-size: 18px; line-height: 1.5;
+           margin: 0; color: #111; background: #fff; }
+
+    /* Accessibility: skip link is hidden until you press Tab */
+    .skip-link { position: absolute; left: -999px; }
+    .skip-link:focus { left: 10px; top: 10px; background: yellow; padding: 8px; }
+
+    header { background: #123a6b; color: #fff; padding: 15px; }  /* high contrast */
+    nav ul { list-style: none; padding: 0; margin: 0; background: #1d4f91; }
+    nav li { display: inline-block; }
+    nav a { display: block; padding: 12px 16px; color: #fff; }
+
+    /* Accessibility: clear outline when using the keyboard */
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid orange;
+    }
+
+    main, footer { padding: 15px; }
+    button { background: #123a6b; color: #fff; border: none;
+             padding: 10px 20px; font-size: 18px; }
+  </style>
+</head>
+
+<body>
+
+  <!-- Skip link: lets keyboard users jump straight to the content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Semantic elements: header, nav, main, footer -->
+  <header>
+    <h1>Student Portal</h1>
+  </header>
+
+  <!-- aria-label tells screen readers what this navigation is -->
+  <nav aria-label="Main menu">
+    <ul>
+      <li><a href="#main-content">Home</a></li>
+      <li><a href="#contact-form">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <h2>Welcome</h2>
+
+    <!-- alt text describes the image for people who cannot see it -->
+    <img src="college.jpg" alt="Front gate of the college building with students walking in" width="300">
+
+    <h2 id="contact-form">Contact Form</h2>
+
+    <form action="#" method="post">
+
+      <!-- Every input has a label linked using for / id -->
+      <p>
+        <label for="name">Full name (required):</label><br>
+        <input type="text" id="name" name="name" required>
+      </p>
+
+      <p>
+        <label for="email">Email (required):</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <!-- fieldset + legend group related controls -->
+      <fieldset>
+        <legend>Preferred contact method</legend>
+        <input type="radio" id="by-email" name="method" value="email">
+        <label for="by-email">Email</label>
+        <input type="radio" id="by-phone" name="method" value="phone">
+        <label for="by-phone">Phone</label>
+      </fieldset>
+
+      <p>
+        <label for="msg">Message:</label><br>
+        <textarea id="msg" name="msg" rows="4" cols="40"></textarea>
+      </p>
+
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 College Student Portal</p>
+  </footer>
+
+</body>
+</html>

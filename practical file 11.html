@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Basics</title>
+
+  <!-- 1. EXTERNAL CSS: styles come from a separate .css file -->
+  <link rel="stylesheet" href="task11_style.css">
+
+  <!-- 2. INTERNAL CSS: styles written inside <style> in the head -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;   /* typography: font */
+      font-size: 18px;                  /* unit: px */
+      line-height: 1.6;                 /* unitless number */
+      background-color: #f0f0f0;        /* colour as hex code */
+    }
+
+    p {
+      color: rgb(50, 50, 50);           /* colour as rgb */
+      width: 80%;                       /* unit: percent */
+      margin: 10px auto;
+    }
+
+    h2 {
+      color: crimson;                   /* colour as name */
+      font-size: 2em;                   /* unit: em */
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .big-text {
+      font-size: 1.5rem;                /* unit: rem */
+      font-weight: bold;
+      font-style: italic;
+      text-decoration: underline;
+      text-align: center;
+    }
+
+    a {
+      color: hsl(210, 80%, 40%);        /* colour as hsl */
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Basics</h1>
+
+  <h2>Internal CSS</h2>
+  <p>This paragraph is styled by the style tag inside the head.</p>
+
+  <h2>External CSS</h2>
+  <p class="highlight">This text uses the .highlight class from the external file.</p>
+  <p id="note">This box uses the #note ID from the external file.</p>
+
+  <h2>Inline CSS</h2>
+  <!-- 3. INLINE CSS: style written directly inside the tag -->
+  <p style="color: white; background-color: purple; padding: 10px;">
+    This paragraph is styled using inline CSS.
+  </p>
+
+  <p class="big-text">Text styling: bold, italic, underline, centred</p>
+
+  <p>Visit <a href="https://developer.mozilla.org">MDN Web Docs</a> to learn more.</p>
+
+</body>
+</html>
